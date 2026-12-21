@@ -43,8 +43,8 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cts%2Cnextjs%2Cazure%2Cdocker%2Cterraform%2Cpostgres%2Cgithubactions%2Cgit&theme=dark">
-    <img alt="Python, FastAPI, TypeScript, Next.js, Azure, Docker, Terraform, Postgres, GitHub Actions, Git" src="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,azure,docker,terraform,postgres,githubactions,git&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cts%2Cnextjs%2Cazure%2Caws%2Cdocker%2Cterraform%2Cpostgres%2Cgithubactions%2Cgit&theme=dark">
+    <img alt="Python, FastAPI, TypeScript, Next.js, Azure, AWS, Docker, Terraform, Postgres, GitHub Actions, Git" src="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,azure,aws,docker,terraform,postgres,githubactions,git&theme=light">
   </picture>
 </p>
 
