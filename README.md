@@ -7,6 +7,12 @@
   <img alt="Building AI products for the UK Justice System. Evaluated before shipped, observable after." src="https://readme-typing-svg.demolab.com/?font=Courier+New&weight=600&size=18&pause=1600&color=1EA1A6&center=true&vCenter=true&width=680&lines=Building+AI+products+for+the+UK+Justice+System;Evaluated+before+shipped%2C+observable+after">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/adela-f-iliescu-20996131/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Adela%20Iliescu-1ea1a6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f5f62"></a>
+  &nbsp;
+  <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit on GitHub" src="https://img.shields.io/badge/GitHub-Justice%20AI%20Unit-1ea1a6?style=for-the-badge&logo=github&logoColor=white&labelColor=0f5f62"></a>
+</p>
+
 Forward Deployed Engineer at the Justice AI Unit, UK Ministry of Justice. Based in Cardiff.
 
 I think of my career as a non-linear growth function:
@@ -52,10 +58,5 @@ flowchart LR
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake.svg">
 </picture>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/adela-f-iliescu-20996131/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0f5f62?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit" src="https://img.shields.io/badge/Justice%20AI%20Unit-1ea1a6?style=flat-square&logo=github&logoColor=white"></a>
-</p>
 
 <sub>Parameters subject to continuous update.</sub>
