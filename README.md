@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img alt="Building AI products for the UK justice systems. Evaluated before shipped, observable after." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&pause=1600&color=0F766E&center=true&vCenter=true&width=680&lines=Building+AI+products+for+the+UK+justice+systems;Evaluated+before+shipped%2C+observable+after">
+  <img alt="Building AI products for the UK Justice System. Evaluated before shipped, observable after." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&pause=1600&color=0F766E&center=true&vCenter=true&width=680&lines=Building+AI+products+for+the+UK+Justice+System;Evaluated+before+shipped%2C+observable+after">
 </p>
 
 Forward Deployed Engineer at the Justice AI Unit, UK Ministry of Justice. Based in Cardiff.
