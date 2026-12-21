@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1d4ed8&height=170&section=header&text=Adela%20Iliescu&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%7C%20Justice%20AI%20Unit%2C%20UK%20Ministry%20of%20Justice&descSize=16&descAlignY=58&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e%2C100:1d4ed8&height=170&section=header&text=Adela%20Iliescu&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%7C%20Justice%20AI%20Unit%2C%20UK%20Ministry%20of%20Justice&descSize=16&descAlignY=58&animation=fadeIn">
   <img alt="Adela Iliescu, Forward Deployed Engineer, Justice AI Unit" src="https://capsule-render.vercel.app/api?type=waving&color=0:99f6e4,100:bfdbfe&height=170&section=header&text=Adela%20Iliescu&fontSize=44&fontColor=0f172a&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%7C%20Justice%20AI%20Unit%2C%20UK%20Ministry%20of%20Justice&descSize=16&descAlignY=58&animation=fadeIn">
 </picture>
 
@@ -16,7 +16,7 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
-flowchart LR
+flowchart TD
     phd["PhD, computational neuroscience<br/>Cardiff University"]
     ons["Data Scientist<br/>ONS Data Science Campus"]
     yjb["Senior Data Scientist<br/>Youth Justice Board, MoJ"]
@@ -48,7 +48,7 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,azure,docker,terraform,postgres,githubactions,git&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cts%2Cnextjs%2Cazure%2Cdocker%2Cterraform%2Cpostgres%2Cgithubactions%2Cgit&theme=dark">
     <img alt="Python, FastAPI, TypeScript, Next.js, Azure, Docker, Terraform, Postgres, GitHub Actions, Git" src="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,azure,docker,terraform,postgres,githubactions,git&theme=light">
   </picture>
 </p>
