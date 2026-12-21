@@ -54,6 +54,7 @@ flowchart LR
 </picture>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/adela-f-iliescu-20996131/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0f5f62?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit" src="https://img.shields.io/badge/Justice%20AI%20Unit-1ea1a6?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
