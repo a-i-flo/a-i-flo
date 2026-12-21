@@ -16,6 +16,7 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 320, "rankSpacing": 40}}}%%
 flowchart TD
     phd["PhD, computational neuroscience<br/>Cardiff University"]
     ons["Data Scientist<br/>ONS Data Science Campus"]
