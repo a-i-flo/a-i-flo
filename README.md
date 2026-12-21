@@ -16,14 +16,14 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 180, "rankSpacing": 36}}}%%
+%%{init: {"flowchart": {"wrappingWidth": 180, "rankSpacing": 24}}}%%
 flowchart LR
     phd["PhD, computational<br/>neuroscience<br/>Cardiff University"]
     ons["Data Scientist<br/>ONS Data Science<br/>Campus"]
     yjb["Senior Data Scientist<br/>Youth Justice Board"]
     dbt["Senior Data Scientist<br/>MLOps, Department for<br/>Business and Trade"]
     jaiu["Forward Deployed<br/>Engineer<br/>Justice AI Unit"]
-    pad["padding"]:::hidden
+    pad["padding padding padding"]:::hidden
     phd --> ons --> yjb --> dbt --> jaiu ~~~ pad
     classDef hidden display: none;
 ```
