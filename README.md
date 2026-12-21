@@ -23,9 +23,9 @@ flowchart LR
     yjb["Senior Data Scientist<br/>Youth Justice Board"]
     dbt["Senior Data Scientist<br/>MLOps, Department for<br/>Business and Trade"]
     jaiu["Forward Deployed<br/>Engineer<br/>Justice AI Unit"]
-    pad["padding padding padding"]:::hidden
+    pad["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]:::hidden
     phd --> ons --> yjb --> dbt --> jaiu ~~~ pad
-    classDef hidden display: none;
+    classDef hidden fill:none,stroke:none,color:transparent;
 ```
 
 ### Current parameters
