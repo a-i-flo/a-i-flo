@@ -55,8 +55,8 @@ flowchart LR
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake-dark.svg?v=boxed">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/a-i-flo/a-i-flo/output/github-snake.svg?v=boxed">
 </picture>
 
 <sub>Parameters subject to continuous update.</sub>
