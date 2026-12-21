@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adela-f-iliescu-20996131/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Adela%20Iliescu-1ea1a6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f5f62"></a>
+  <a href="https://www.linkedin.com/in/adela-f-iliescu-20996131/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Adela%20Iliescu-1ea1a6?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIvPjx0ZXh0IHg9IjEyIiB5PSIxNy41IiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBmNWY2MiI%2BaW48L3RleHQ%2BPC9zdmc%2B&logoColor=white&labelColor=0f5f62"></a>
   &nbsp;
   <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit on GitHub" src="https://img.shields.io/badge/GitHub-Justice%20AI%20Unit-1ea1a6?style=for-the-badge&logo=github&logoColor=white&labelColor=0f5f62"></a>
 </p>
