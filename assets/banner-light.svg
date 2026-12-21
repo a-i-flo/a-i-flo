@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="170" viewBox="0 0 854 170" role="img" aria-labelledby="t">
+  <title id="t">Adela Iliescu, Forward Deployed Engineer, Justice AI Unit, UK Ministry of Justice</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9e2e4"/>
+      <stop offset="0.55" stop-color="#4bb8bc"/>
+      <stop offset="1" stop-color="#1ea1a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="854" height="170" fill="url(#g)"/>
+  <path d="M0 128 C 140 162, 290 96, 430 124 S 720 158, 854 118 L 854 170 L 0 170 Z" fill="#ffffff" opacity="0.30"/>
+  <path d="M0 146 C 170 170, 330 122, 480 142 S 760 168, 854 140 L 854 170 L 0 170 Z" fill="#ffffff" opacity="0.30"/>
+  <g font-family="'Courier New', Courier, monospace">
+    <text x="28" y="36" font-size="13" fill="#0f5f62" opacity="0.9">$ whoami</text>
+    <text x="427" y="84" text-anchor="middle" font-size="44" font-weight="700" fill="#063436" letter-spacing="1">Adela Iliescu</text>
+    <text x="427" y="114" text-anchor="middle" font-size="15" fill="#063436">Forward Deployed Engineer | Justice AI Unit, UK Ministry of Justice</text>
+  </g>
+</svg>
