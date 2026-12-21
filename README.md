@@ -16,15 +16,16 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 320, "rankSpacing": 40}}}%%
-flowchart TD
-    phd["PhD, computational neuroscience<br/>Cardiff University"]
-    ons["Data Scientist<br/>ONS Data Science Campus"]
-    yjb["Senior Data Scientist<br/>Youth Justice Board, MoJ"]
-    dbt["Senior Data Scientist, MLOps<br/>Department for Business and Trade"]
-    jaiu["Forward Deployed Engineer<br/>Justice AI Unit, MoJ"]
-    phd -->|curiosity| ons -->|problems worth solving| yjb -->|technology| dbt -->|world| jaiu
-    jaiu -.->|parameters subject to update| jaiu
+%%{init: {"flowchart": {"wrappingWidth": 180, "rankSpacing": 36}}}%%
+flowchart LR
+    phd["PhD, computational<br/>neuroscience<br/>Cardiff University"]
+    ons["Data Scientist<br/>ONS Data Science<br/>Campus"]
+    yjb["Senior Data Scientist<br/>Youth Justice Board"]
+    dbt["Senior Data Scientist<br/>MLOps, Department for<br/>Business and Trade"]
+    jaiu["Forward Deployed<br/>Engineer<br/>Justice AI Unit"]
+    pad["padding"]:::hidden
+    phd --> ons --> yjb --> dbt --> jaiu ~~~ pad
+    classDef hidden display: none;
 ```
 
 ### Current parameters
@@ -34,16 +35,7 @@ flowchart TD
 | Building | LLM-powered tools for frontline justice services: FastAPI, Next.js, Azure, Terraform |
 | Optimising for | evaluated before shipped, observable after, privacy by default |
 | Learning | TypeScript, Swift, and system design in an AI-powered world |
-| Side quests | a voice-powered personal assistant (SaySo), fact-checking claims with LLMs (factverifai), recipes in one place (CookNote), and Cardiff above sea level (in theory) |
-
-### Things I made
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [cardiff-flood-map](https://github.com/a-i-flo/cardiff-flood-map) | Interactive sea-level and rainfall scenarios for Cardiff on a 5 m elevation model. [Live demo](https://cardiff-flood-map.fly.dev). | Django, Python |
-| [factverifai](https://github.com/a-i-flo/factverifai) | `pip install factverifai`. Extracts claims from text and fact-checks them with open LLMs and web search. | Python |
-| [hybrid_scout](https://github.com/a-i-flo/hybrid_scout) | Hybrid semantic + BM25 search over PDFs with OpenSearch and Bedrock. | Python |
-| SaySo | Voice-powered personal assistant for macOS, built on on-device speech recognition. | Swift |
+| Selected side quests | a voice-powered personal assistant (SaySo), fact-checking claims with LLMs ([factverifai](https://github.com/a-i-flo/factverifai)), recipes in one place (CookNote), and Cardiff above sea level ([in theory](https://github.com/a-i-flo/cardiff-flood-map)) |
 
 ### Stack
 
