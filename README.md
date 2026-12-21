@@ -16,18 +16,18 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Courier New, monospace", "primaryColor": "#d9f1f2", "primaryBorderColor": "#1ea1a6", "primaryTextColor": "#063436", "lineColor": "#1ea1a6"}, "flowchart": {"wrappingWidth": 200, "rankSpacing": 24}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Courier New, monospace", "primaryColor": "#d9f1f2", "primaryBorderColor": "#1ea1a6", "primaryTextColor": "#063436", "lineColor": "#1ea1a6"}, "flowchart": {"wrappingWidth": 220, "rankSpacing": 24}}}%%
 flowchart LR
     phd["PhD, Computational<br/>Neuroscience<br/>Cardiff University"]
     ons["Data Scientist<br/>ONS Data Science<br/>Campus"]
     yjb["Senior Data Scientist<br/>Youth Justice Board"]
     dbt["Senior Data Scientist<br/>MLOps, Department for<br/>Business and Trade"]
     jaiu["Forward Deployed<br/>Engineer<br/>Justice AI Unit"]
-    pad["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]:::hidden
+    pad["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]:::hidden
     phd --> ons --> yjb --> dbt --> jaiu ~~~ pad
     classDef default fill:#d9f1f2,stroke:#1ea1a6,stroke-width:1.5px,color:#063436;
     classDef hidden fill:none,stroke:none,color:transparent;
-    linkStyle default stroke:#1ea1a6,stroke-width:1.5px;
+    linkStyle 0,1,2,3 stroke:#1ea1a6,stroke-width:1.5px;
 ```
 
 ### Current parameters
