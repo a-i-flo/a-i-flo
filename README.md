@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e%2C100:1d4ed8&height=170&section=header&text=Adela%20Iliescu&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%7C%20Justice%20AI%20Unit%2C%20UK%20Ministry%20of%20Justice&descSize=16&descAlignY=58&animation=fadeIn">
-  <img alt="Adela Iliescu, Forward Deployed Engineer, Justice AI Unit" src="https://capsule-render.vercel.app/api?type=waving&color=0:99f6e4,100:bfdbfe&height=170&section=header&text=Adela%20Iliescu&fontSize=44&fontColor=0f172a&fontAlignY=36&desc=Forward%20Deployed%20Engineer%20%7C%20Justice%20AI%20Unit%2C%20UK%20Ministry%20of%20Justice&descSize=16&descAlignY=58&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-i-flo/a-i-flo/main/assets/banner-dark.svg">
+  <img alt="Adela Iliescu, Forward Deployed Engineer, Justice AI Unit, UK Ministry of Justice" src="https://raw.githubusercontent.com/a-i-flo/a-i-flo/main/assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
-  <img alt="Building AI products for the UK Justice System. Evaluated before shipped, observable after." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&pause=1600&color=0F766E&center=true&vCenter=true&width=680&lines=Building+AI+products+for+the+UK+Justice+System;Evaluated+before+shipped%2C+observable+after">
+  <img alt="Building AI products for the UK Justice System. Evaluated before shipped, observable after." src="https://readme-typing-svg.demolab.com/?font=Courier+New&weight=600&size=18&pause=1600&color=1EA1A6&center=true&vCenter=true&width=680&lines=Building+AI+products+for+the+UK+Justice+System;Evaluated+before+shipped%2C+observable+after">
 </p>
 
 Forward Deployed Engineer at the Justice AI Unit, UK Ministry of Justice. Based in Cardiff.
@@ -16,16 +16,18 @@ $$G(t) = f(\text{curiosity},\ \text{problems worth solving},\ \text{technology},
 None of the variables are constant, so expecting linear growth would be a questionable modelling assumption. The trajectory so far:
 
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 180, "rankSpacing": 24}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Courier New, monospace", "primaryColor": "#d9f1f2", "primaryBorderColor": "#1ea1a6", "primaryTextColor": "#063436", "lineColor": "#1ea1a6"}, "flowchart": {"wrappingWidth": 200, "rankSpacing": 24}}}%%
 flowchart LR
-    phd["PhD, computational<br/>neuroscience<br/>Cardiff University"]
+    phd["PhD, Computational<br/>Neuroscience<br/>Cardiff University"]
     ons["Data Scientist<br/>ONS Data Science<br/>Campus"]
     yjb["Senior Data Scientist<br/>Youth Justice Board"]
     dbt["Senior Data Scientist<br/>MLOps, Department for<br/>Business and Trade"]
     jaiu["Forward Deployed<br/>Engineer<br/>Justice AI Unit"]
     pad["#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;#nbsp;"]:::hidden
     phd --> ons --> yjb --> dbt --> jaiu ~~~ pad
+    classDef default fill:#d9f1f2,stroke:#1ea1a6,stroke-width:1.5px,color:#063436;
     classDef hidden fill:none,stroke:none,color:transparent;
+    linkStyle default stroke:#1ea1a6,stroke-width:1.5px;
 ```
 
 ### Current parameters
@@ -52,7 +54,7 @@ flowchart LR
 </picture>
 
 <p align="center">
-  <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit" src="https://img.shields.io/badge/Justice%20AI%20Unit-1d4ed8?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/JusticeAIUnit"><img alt="Justice AI Unit" src="https://img.shields.io/badge/Justice%20AI%20Unit-1ea1a6?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
 <sub>Parameters subject to continuous update.</sub>
